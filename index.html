@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Thapa | IT Student</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fontawesome/css/all.min.css" integrity="sha512-..." crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!--     NAVIGATION SECTION    -->
+  <nav>
+    <div class="logo">Aryan.</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-btn">Hire Me</a></li>
+    </ul>
+  </nav>
+  <!--     HOME SECTION    -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="availability-wrapper">
+        <span class="availability-badge">
+          <span class="dot"></span>
+          Available for new projects
+        </span>
+      </div>
+      <h1 class="reveal">IT Student &<br><span>Future Developer</span></h1>
+      <p class="fade">
+        I’m an IT student starting my career in the IT field,
+        passionate about modern web development.Building Modern & Responsive Websites.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Let's Talk<i class="fa-solid fa-arrow-right"></i></a>
+        <a href="cv.pdf" class="btn secondary" download>Download CV<i class="fa-solid fa-download"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="code-card" id="codeCard">
+        <div class="paint-icon">
+          <i data-lucide="palette"></i>
+        </div>
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <pre><code>
+      const developer = {
+        name: "Aryan",
+        role: "Frontend Developer",
+        skills: ["HTML", "CSS", "JavaScript"],
+        hardWorker: true
+      };
+    </code></pre>
+      </div>
+    </div>
+  </section>
+  <!--     ABOUT SECTION    -->
+  <section class="about" id="about">
+
+    <div class="about-text animate" id="about-text">
+      <h2 class="title">About <span>Me</span></h2>
+      <p class="Add-on title"><strong>Currently looking for:</strong>Entry-level IT roles & freelance web projects and
+        others.</p>
+      <br>
+       <p class="fade">
+        I'm an It fresher and aspiring web developer with a strong interest in building clean,responsive,and
+        user-friendly
+        websites.I have hands-on experience with HTML, CSS, and basic JavaScript, and I enjoy turning simple ideas into
+        functional web pages.<br><br>As a beginner in the industry.I'm highly motivated to learn,improve my skills,and
+        work
+        on
+        real-world projects.I'm currently looking for entry-level opportunities and freelance projects where I can grow
+        as
+        a developer whiledelivering reliable and quality work.
+      </p>
+    </div>
+
+    <div class="about-img animate">
+      <img src="IMG_3910.jpeg">
+    </div>
+
+  </section>
+  <!--     SKILLS SECTION    -->
+  <section class="skills" id="skills">
+    <div class="skill-header">
+      <h2>Technical <span>Arsenal</span></h2>
+      <p>
+        The tools and technologies I use to bring ideas to life.
+        I'm always learning and expanding my stack.
+      </p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card" style="--delay: 0s">
+        <div class="icon-box">
+          <i data-lucide="layout"></i>
+        </div>
+        <h3>Frontend Dev</h3>
+        <p>HTML, CSS, Basic JavaScript</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.1s">
+        <div class="icon-box">
+          <i data-lucide="palette"></i>
+        </div>
+        <h3>Web Design</h3>
+        <p>UI Basics, Layout, Colors</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.2s">
+        <div class="icon-box">
+          <i data-lucide="code"></i>
+        </div>
+        <h3>JavaScript (Basics)</h3>
+        <p>DOM, Events, Logic</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.3s">
+        <span class="badge">Learning</span>
+        <div class="icon-box">
+          <i data-lucide="server"></i>
+        </div>
+        <h3>Backend (Learning)</h3>
+        <p>Node.js, API Basics</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.4s">
+        <div class="icon-box">
+          <i data-lucide="database"></i>
+        </div>
+        <h3>Database (Basics)</h3>
+        <p>SQL Concepts</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.5s">
+        <div class="icon-box">
+          <i data-lucide="git-branch"></i>
+        </div>
+        <h3>Git & Tools</h3>
+        <p>Git, GitHub, VS Code</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.6s">
+        <div class="icon-box">
+          <i data-lucide="smartphone"></i>
+        </div>
+        <h3>Responsive Design</h3>
+        <p>Flexbox, Mobile-first</p>
+      </div>
+
+      <div class="skill-card" style="--delay: 0.7s">
+        <div class="icon-box">
+          <i data-lucide="brain"></i>
+        </div>
+        <h3>Problem Solving</h3>
+        <p>Debugging,Logical Thinking</p>
+      </div>
+    </div>
+  </section>
+  <!--     PROJECT SECTION    -->
+  <section class="projects" id="projects">
+    <div class="project-container">
+    <div class="project-header">  
+      <div>
+       <h2>Features <span>Work</span></h2>
+      <p class="project-headerp"> A selection of projects that showcase my skills and learning journey.</p>
+      </div> 
+    <a href="#" class="view-all">View-all Projects
+      <i data-lucide="arrow-right"></i>
+    </a>
+    </div>
+    <div class="project-grid">
+      <!-- Project 1-->
+      <div class="project-card">
+        <img src="images/protfolio.png" alt="Protfolio Website">
+        <div class="project-content">
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio website built to showcase my skills,
+            projects, and contact information.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="#" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="#" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+      <!-- Project 2-->
+      <div class="project-card">
+        <img src="images/todo.png" alt="Todo App">
+        <div class="project-content">
+          <h3>Task Manager Web App</h3>
+          <p>
+            A simple task management app with add, delete, and mark-as-complete
+            functionality using JavaScript.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://aryan08ar-thapa.github.io/task-flow/" target="_blank" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="https://github.com/aryan08ar-thapa/task-flow" target="_blank" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+      <!-- Project 3-->
+      <div class="project-card">
+        <img src="images/landing.png" alt="Landing Page">
+        <div class="project-content">
+          <h3>Bussiness Landing Page</h3>
+          <p>
+            A clean and modern landing page design focus on layout,
+            responsiveness, and user experience.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://aryan08ar-thapa.github.io/bussiness-landing-pages/" target="_blank" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="https://github.com/aryan08ar-thapa/bussiness-landing-pages" target="_blank" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+      <!-- Project 4-->
+      <div class="project-card">
+        <img src="images/calculator.png" alt="Todo App">
+        <div class="project-content">
+          <h3>A calculator Web App</h3>
+          <p>
+            A Basic calculator with clean UI and JavaScript logic.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://aryan08ar-thapa.github.io/first-calculator/" target="_blank" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="https://github.com/aryan08ar-thapa/first-calculator/" target="_blank" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+      <!-- Project 5-->
+      <div class="project-card">
+        <img src="images/todo.png" alt="Todo App">
+        <div class="project-content">
+          <h3>Contact Form website</h3>
+          <p>
+            Responsive contact form with input vaildation.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://aryan08ar-thapa.github.io/contact-form/" target="_blank" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="https://github.com/aryan08ar-thapa/contact-form/" target="_blank" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+      <!-- Project 6-->
+      <div class="project-card">
+        <img src="images/businesswebsite.png" alt="Business website">
+        <div class="project-content">
+          <h3>Small Business Website</h3>
+          <p>
+            A Responsive multi-page website designed for small businesses
+            with clean UI and mobile-first layout.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://aryan08ar-thapa.github.io/small-bussiness/" class="live">
+              <i data-lucide="external-link"></i>Live Demo</a>
+            <a href="https://github.com/aryan08ar-thapa/small-bussiness/" class="code">
+              <i data-lucide="github"></i>Source Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--     CONTACT SECTION    -->
+  <section class="contact" id="contact">
+   <div class="contact-container">
+    <!--Left:Contact Info-->
+    <div class="contact-info">
+      <h2>Contact information</h2>
+      <p>
+        Feel free to reach out to me any time.
+        I am open to discuss your ideas and projects.
+      </p>
+
+      <div class="info-item">
+        <i data-lucide="mail"></i>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+
+      <div class="info-item">
+        <i data-lucide="globe"></i>
+        <a href="#">www.example.com</a>
+      </div>
+
+      <div class="spcial-icons">
+        <a href="#"><i data-lucide="twitter"></i></a>
+        <a href="#"><i data-lucide="linkedin"></i></a>
+        <a href="#"><i data-lucide="github"></i></a>
+      </div>
+    </div>
+    <!-- Right: Contact Form -->
+     <div class="contact-form">
+      <h2>Send a Message</h2>
+
+      <form>
+        <div class="input-group">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="Email" required>
+        </div>
+
+        <textarea placeholder="Tell me about your project..." required></textarea>
+
+        <button type="submit">
+          Send Message
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+     </div>
+   </div>
+  </section>
+
+  <footer class="footer ">© 2026 Aryan Thapa</footer>
+  <div class="side-widget" onclick="toggleCode()">
+    <i data-lucide="code"></i>
+  </div>
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+<div class="ats-keywords">
+  HTML, CSS, JavaScript, Frontend Development, Web Design,
+  Responsive Design, Git, GitHub, BAsic Backend Development,
+  Node.js, SQL Basics, Website Development, UI Design,
+  Entry Level Web Developer, IT fresher
+</div>
+
+</html>
